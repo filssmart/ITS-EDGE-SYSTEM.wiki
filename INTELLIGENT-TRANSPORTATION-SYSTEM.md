@@ -8,9 +8,9 @@ The Intelligent Transportation System (ITS) Edge System is an innovative solutio
 
 Los Angeles faces significant traffic management challenges:
 
-* Average commuters spend 119 hours per year in traffic
-* 9.2 billion annual cost due to traffic congestion
-* 72% of LA residents report traffic as their top concern
+* Average commuters spend 102 hours per year in traffic
+* 9.7 billion annual cost due to traffic congestion, $2,408 per driver.
+* 84% of LA residents report traffic as their top concern
 
 Our ITS Edge System addresses these challenges by:
 
