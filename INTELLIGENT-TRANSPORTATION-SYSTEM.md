@@ -1,5 +1,3 @@
-                                       **#  Welcome to the Intelligent Transportation System-Edge**
-
 # Introduction:
 
 The Intelligent Transportation System (ITS) Edge System is an innovative solution designed to optimize traffic flow and reduce congestion in congested cities like Los Angeles through edge computing and machine learning. This system processes real-time traffic data at the edge, enabling quick response times and efficient traffic management.
